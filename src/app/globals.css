@@ -20,8 +20,8 @@
   --color-accent: var(--color-accent);
   --color-surface: var(--color-surface);
   --color-line: var(--color-line);
-  --font-sans: var(--font-pretendard), "Malgun Gothic", "Apple SD Gothic Neo",
-    sans-serif;
+  --font-sans:
+    var(--font-pretendard), "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   --radius-card: 12px;
   --radius-btn: 8px;
 }
