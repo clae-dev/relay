@@ -11,8 +11,16 @@ import { useStore } from "@/lib/store";
 import type { UsageStatus } from "@/lib/types";
 
 const OPTIONS: { value: UsageStatus; title: string; description: string }[] = [
-  { value: "plenty", title: "많이 남음", description: "알림일을 다시 조정할게요." },
-  { value: "almost_done", title: "거의 다 씀", description: "리필을 예약할게요." },
+  {
+    value: "plenty",
+    title: "많이 남음",
+    description: "알림일을 다시 조정할게요.",
+  },
+  {
+    value: "almost_done",
+    title: "거의 다 씀",
+    description: "리필을 예약할게요.",
+  },
   { value: "stopped", title: "사용 중단", description: "다음에 예약할게요." },
 ];
 
