@@ -65,9 +65,7 @@ export default function UsageCheckPage() {
         <div className="flex items-center gap-3 rounded-card border border-line p-3.5">
           <ProductThumb tone={product.tone} size={52} />
           <div>
-            <p className="text-[13.5px] font-bold text-ink">
-              {product.brand}
-            </p>
+            <p className="text-[13.5px] font-bold text-ink">{product.brand}</p>
             <p className="text-[13.5px] text-ink leading-snug">
               {product.name} {product.option} (리필)
             </p>
