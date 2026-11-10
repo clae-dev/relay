@@ -215,7 +215,9 @@ function SubscriptionCard({
           {sub.status === "pending_shipment" ? "배송 상태" : "다음 알림 예정일"}
         </span>
         <span className="font-bold text-ink">
-          {sub.status === "pending_shipment" ? sub.deliveryEta : sub.nextNotifyDate}
+          {sub.status === "pending_shipment"
+            ? sub.deliveryEta
+            : sub.nextNotifyDate}
         </span>
       </div>
 
