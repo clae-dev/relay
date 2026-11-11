@@ -67,8 +67,7 @@ export default function OrderCompletePage() {
             </Link>
             <p className="mt-3 text-center text-[12.5px] leading-relaxed text-ink-faint">
               구매일로부터 {product?.benefitWindowDays ?? 120}일 안에 신청하면
-              <br />
-              첫 리필을 당시 혜택가로 구매할 수 있어요.
+              <br />첫 리필을 당시 혜택가로 구매할 수 있어요.
             </p>
           </div>
         </div>
