@@ -104,9 +104,7 @@ export default function OrderCompletePage() {
                 <p className="text-[13.5px] font-bold text-ink">
                   {product.brand} {product.name}
                 </p>
-                <p className="text-[12.5px] text-ink-faint">
-                  {product.option}
-                </p>
+                <p className="text-[12.5px] text-ink-faint">{product.option}</p>
                 <p className="mt-0.5 text-[14px] font-bold text-ink">
                   {formatWon(product.price)}
                 </p>
