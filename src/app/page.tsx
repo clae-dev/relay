@@ -6,12 +6,7 @@ import { PRODUCT_LIST, formatWon } from "@/lib/data";
 export default function HomePage() {
   return (
     <div className="flex min-h-full flex-1 flex-col">
-      <TopBar
-        title="아모레몰"
-        showBack={false}
-        showSearch
-        showBag
-      />
+      <TopBar title="아모레몰" showBack={false} showSearch showBag />
 
       <Link
         href="/my/refills"
