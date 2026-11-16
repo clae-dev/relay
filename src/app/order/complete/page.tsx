@@ -115,10 +115,7 @@ export default function OrderCompletePage() {
 
         <div className="mt-6 px-4">
           <Row label="첫 리필 발송" value={lastOrder.nextRefillDate} />
-          <Row
-            label="결제 예정"
-            value={formatWon(product?.refillPrice ?? 0)}
-          />
+          <Row label="결제 예정" value={formatWon(product?.refillPrice ?? 0)} />
           <Row label="알림" value="발송 3일 전" />
         </div>
       </div>
