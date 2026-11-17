@@ -99,9 +99,7 @@ export default function ProductPage() {
             <p className="text-[13.5px] font-bold text-primary">
               RE:LAY 체험 혜택
             </p>
-            <p className="text-[13px] text-ink-soft">
-              첫 리필도 지금 할인가로
-            </p>
+            <p className="text-[13px] text-ink-soft">첫 리필도 지금 할인가로</p>
             <p className="text-[11.5px] text-ink-faint">
               구매 후 {product.benefitWindowDays}일 안에 예약
             </p>
