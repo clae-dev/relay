@@ -42,7 +42,8 @@ export default function CombineSelectPage() {
     );
   }
 
-  const draft = draftRefillCheckout?.primaryId === sub.id ? draftRefillCheckout : null;
+  const draft =
+    draftRefillCheckout?.primaryId === sub.id ? draftRefillCheckout : null;
   const combine = draft?.combine ?? false;
   const selectedIds = draft?.selectedIds ?? [sub.id];
 
