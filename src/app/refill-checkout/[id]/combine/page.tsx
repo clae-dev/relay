@@ -197,9 +197,7 @@ function ShippingOption({
             selected ? "border-primary" : "border-ink-faint"
           }`}
         >
-          {selected && (
-            <span className="h-2.5 w-2.5 rounded-full bg-primary" />
-          )}
+          {selected && <span className="h-2.5 w-2.5 rounded-full bg-primary" />}
         </span>
         <div>
           <p className="text-[14px] font-bold text-ink">{title}</p>
