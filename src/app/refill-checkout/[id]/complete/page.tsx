@@ -11,8 +11,12 @@ import { useStore } from "@/lib/store";
 
 export default function RefillOrderCompletePage() {
   const router = useRouter();
-  const { lastRefillOrder, getSubscription, continueSubscription, endSubscription } =
-    useStore();
+  const {
+    lastRefillOrder,
+    getSubscription,
+    continueSubscription,
+    endSubscription,
+  } = useStore();
 
   if (!lastRefillOrder) {
     return (
