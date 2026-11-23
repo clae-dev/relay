@@ -68,9 +68,7 @@ export default function RefillCheckoutPage() {
 
       <div className="flex-1 overflow-y-auto pb-4">
         <div className="px-4 pt-4">
-          <h2 className="mb-2.5 text-[15px] font-bold text-ink">
-            주문 상품
-          </h2>
+          <h2 className="mb-2.5 text-[15px] font-bold text-ink">주문 상품</h2>
           <div className="flex flex-col gap-2.5">
             {includedIds.map((id) => {
               const s = getSubscription(id);
