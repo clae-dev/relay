@@ -20,10 +20,7 @@ export function SecondaryButton({ className = "", ...props }: ButtonProps) {
   );
 }
 
-export function DangerGhostButton({
-  className = "",
-  ...props
-}: ButtonProps) {
+export function DangerGhostButton({ className = "", ...props }: ButtonProps) {
   return (
     <button
       {...props}
