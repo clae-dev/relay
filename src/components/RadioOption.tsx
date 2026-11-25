@@ -20,9 +20,7 @@ export function RadioOption({
       type="button"
       onClick={onSelect}
       className={`flex w-full items-start gap-3 rounded-card border p-4 text-left transition ${
-        selected
-          ? "border-primary bg-primary-soft/40"
-          : "border-line bg-white"
+        selected ? "border-primary bg-primary-soft/40" : "border-line bg-white"
       }`}
     >
       <span
