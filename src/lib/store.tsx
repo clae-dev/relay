@@ -135,9 +135,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       const product = draft ? PRODUCTS[draft.productId] : undefined;
       if (!draft || !product) return prev;
 
-      const paidAmount = draft.withSubscription
-        ? product.price
-        : product.price;
+      const paidAmount = draft.withSubscription ? product.price : product.price;
       const nextRefillDate = addDays(product.benefitWindowDays);
 
       const order: CompletedOrder = {
