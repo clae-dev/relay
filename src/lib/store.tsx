@@ -219,7 +219,11 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       ...prev,
       subscriptions: prev.subscriptions.map((s) =>
         s.id === id
-          ? { ...s, nextNotifyDate: addDays(14), cycleProgress: Math.max(0, s.cycleProgress - 20) }
+          ? {
+              ...s,
+              nextNotifyDate: addDays(14),
+              cycleProgress: Math.max(0, s.cycleProgress - 20),
+            }
           : s,
       ),
     }));
